@@ -1,0 +1,10 @@
+{
+  "description": "Import websites to quickly bring their content and structure into your workspace for easier reuse and management.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
